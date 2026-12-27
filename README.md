@@ -159,3 +159,7 @@ bridge logs where and exits with an error, so systemd restarts it.
 
 `python3 -m unittest` uses fakes for Telegram, Jira, `gh`, `fm-inbox.sh`, `systemctl`, Lavish, Chrome
 and the speech model.
+
+## License
+
+Copyright (C) 2026 Mark Friedgan. AGPL-3.0, see [LICENSE](LICENSE).
