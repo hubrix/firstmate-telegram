@@ -1,0 +1,9 @@
+.env
+state.json
+state.json.tmp
+bridge.log
+group.jsonl
+outbox/
+inbox/
+pending/
+__pycache__/
